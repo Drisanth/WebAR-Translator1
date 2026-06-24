@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">WebAR Translator</string>
+    <string name="title_activity_main">WebAR Translator</string>
+    <string name="package_name">com.mic.webartranslator</string>
+    <string name="custom_url_scheme">com.mic.webartranslator</string>
+</resources>

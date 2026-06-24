@@ -1,0 +1,21 @@
+/* Fullscreen AR camera */
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: black;
+  touch-action: none; /* prevent scrolling on touch devices */
+}
+
+video, canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover; /* keeps camera aspect ratio and fills screen */
+}
+
+canvas {
+  pointer-events: none; /* let touches pass through */
+}

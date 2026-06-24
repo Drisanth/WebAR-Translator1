@@ -1,0 +1,10 @@
+{
+  "appId": "com.mic.webartranslator",
+  "appName": "WebAR Translator",
+  "webDir": "www",
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": true
+    }
+  }
+}
